@@ -10,6 +10,12 @@ section rather than letting it accumulate indefinitely.
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-25
+
+### Changed
+
+- Dependencies refreshed, including google-genai 3.12 (embeddings unchanged).
+
 ## [1.0.1] - 2026-10-24
 
 ### Changed
